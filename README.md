@@ -11,7 +11,7 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-python train_scGTN.py --dataset Meuro_human_Pancreas_cell --n_top_genes 2000
+python train_scGTN.py --dataset Muraro_human_Pancreas_cell --n_top_genes 2000
 ```
 
 ## Data Format
