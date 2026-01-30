@@ -67,7 +67,7 @@ def get_n_top_genes(dataset_name):
     if 'Mouse_Pancreas_cell' in dataset_name:
         return 1500
     elif 'Human_Pancreas_cell' in dataset_name:
-        return 2000  # Human Pancreas 1, 2, 3, Meuro
+        return 2000  # Human Pancreas 1, 2, 3, Muraro
     elif 'HumanLiver' in dataset_name or 'Human_Liver' in dataset_name:
         return 1500  # Sonya_HumanLiver_counts_top5000
     else:
